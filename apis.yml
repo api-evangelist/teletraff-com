@@ -1,0 +1,28 @@
+aid: teletraff-com
+name: TeleTraff
+description: 'TeleTraff is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/teletraff-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-10'
+modified: '2026-12-10'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://teletraff.com
+- type: Documentation
+  url: https://teletraff.com/en/telegram-tools
+x-submission-notes: Telegram tools API + remote MCP https://teletraff.com/api/public/mcp (OAuth 2.1+PKCE
+  or bearer); github teletraff-guides/teletraff-mcp
+x-submission-probe: tools page 200, MCP 401 (auth)
