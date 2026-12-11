@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TeleTraff is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://teletraff.com
+TeleTraff provides a web‑based panel for Telegram traffic automation, offering modules such as AI‑driven commenting, inviting, mailing, warm‑up, parsing and mass‑reaction tools. Users can manage multiple Telegram accounts, purchase proxies, and run campaigns with AI‑generated prompts. The service includes a pricing page, documentation, blog, and a public MCP endpoint for tool integration. It supports English, Russian and Ukrainian languages and offers a 3‑day free trial.
+
+**Areas:** Telegram · Automation · AI · Marketing · SaaS
+
+## TeleTraff on APIs.io
+
+Everything profiled for TeleTraff is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/teletraff-com/](https://apis.io/providers/teletraff-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [TeleTraff Public API](https://apis.io/apis/teletraff-com/teletraff-public-api/) — TeleTraff public API for sending messages, managing accounts and modules.
+- [TeleTraff Public API V1 API](https://apis.io/apis/teletraff-com/teletraff-public-api-v1-api/) — TeleTraff public API. Authenticate with `Authorization: Bearer tg_sk_live_...` (Settings -> API & MCP). Every error is `{"error": {code, message, hint,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountInfo](https://apis.io/schemas/teletraff-com/teletraff-com-account-info/)
+- [ModuleInfo](https://apis.io/schemas/teletraff-com/teletraff-com-module-info/)
+- [PublicHuntCreateRequest](https://apis.io/schemas/teletraff-com/teletraff-com-public-hunt-create-request/)
+- [PublicLeadResponse](https://apis.io/schemas/teletraff-com/teletraff-com-public-lead-response/)
+- [PublicLeadWriteResponse](https://apis.io/schemas/teletraff-com/teletraff-com-public-lead-write-response/)
+- [PublicPaymentResponse](https://apis.io/schemas/teletraff-com/teletraff-com-public-payment-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Teletraff Com Context](https://apis.io/jsonld/teletraff-com/teletraff-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TeleTraff API Rules](https://apis.io/rules/teletraff-com/teletraff-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TeleTraff Domain Security](https://apis.io/security/teletraff-com/teletraff-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TeleTraff Plans Pricing](https://apis.io/plans/teletraff-com/teletraff-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://teletraff.com)
+- [Documentation](https://teletraff.com/en/telegram-tools)
+- [API reference](https://teletraff.com/api/public/mcp)
+- [Pricing](https://teletraff.com/en/pricing)
+- [Blog](https://teletraff.com/en/blog)
+- [Security](https://teletraff.com/ru/security)
+- [Terms of service](https://teletraff.com/ru/legal/terms-of-service)
+- [Privacy policy](https://teletraff.com/ru/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 49.7** — developing · rubric 0.27.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 50.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 73.2 |
+
+**Agent readiness 36.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/teletraff-com/](https://apis.io/providers/teletraff-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TeleTraff: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/teletraff-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
